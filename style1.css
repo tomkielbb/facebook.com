@@ -1,0 +1,96 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f0f2f5;
+}
+
+.login-container {
+  max-width: 400px;
+  margin: 0 auto;
+  padding: 32px 16px;
+  background-color: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 0 8px rgba(0,0,0,0.1);
+}
+
+.login-container img {
+  display: block;
+  margin: 0 auto 24px auto;
+  width: 100px;
+}
+
+.login-container input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 12px;
+  border: 1px solid #dddfe2;
+  border-radius: 6px;
+  font-size: 16px;
+}
+
+.login-container button {
+  width: 100%;
+  padding: 12px;
+  background-color: #1877f2;
+  color: white;
+  font-weight: bold;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.login-container button:hover {
+  background-color: #166fe5;
+}
+
+.login-container .link {
+  text-align: center;
+  margin-top: 16px;
+}
+
+.login-container .link a {
+  color: #1877f2;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.login-container .separator {
+  text-align: center;
+  margin: 24px 0;
+  color: #606770;
+  font-size: 14px;
+  position: relative;
+}
+
+.login-container .separator::before,
+.login-container .separator::after {
+  content: "";
+  height: 1px;
+  background-color: #ccd0d5;
+  position: absolute;
+  top: 50%;
+  width: 40%;
+}
+
+.login-container .separator::before {
+  left: 0;
+}
+
+.login-container .separator::after {
+  right: 0;
+}
+
+.create-account-btn {
+  display: block;
+  width: 100%;
+  text-align: center;
+  margin-top: 12px;
+  padding: 12px;
+  background-color: #42b72a;
+  color: white;
+  font-weight: bold;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+}
